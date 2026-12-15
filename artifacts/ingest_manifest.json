@@ -1,0 +1,28 @@
+{
+  "completed": true,
+  "backend": "KuzuStore",
+  "fallback_reason": null,
+  "dataset": "PubMedQA pqa_labeled",
+  "dataset_hash": "99af21ea71b69c87b0b190fadd8cb193e9e18cffdb9f2b778b8521862b62dc85",
+  "limit": 1000,
+  "documents": 1000,
+  "demo_notes": 2,
+  "extracted_entities": 6680,
+  "extracted_relations": 5422,
+  "graph_counts": {
+    "nodes": null,
+    "edges": null
+  },
+  "lexicon_size": 26,
+  "vector": {
+    "backend": "fastembed:BAAI/bge-small-en-v1.5",
+    "documents": 1002,
+    "chunks": 1002,
+    "model": "BAAI/bge-small-en-v1.5",
+    "dim": 384
+  },
+  "failures": [],
+  "started_at": "2026-12-13T07:26:51.806424+00:00",
+  "finished_at": "2026-12-13T09:27:36.838720+00:00",
+  "elapsed_seconds": 7245.03
+}

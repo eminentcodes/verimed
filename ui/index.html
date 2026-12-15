@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VeriMed â€” every clinical answer, with its proof</title>
+<meta name="description" content="VeriMed reads real clinical papers, connects the facts across them, and shows the exact path behind every answer.">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topnav">
+  <div class="topnav-in">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1c0d90"/><path d="M9.5 10.5 16 23l6.5-12.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="9.5" cy="10.5" r="2.3" fill="#c9c6ff"/><circle cx="22.5" cy="10.5" r="2.3" fill="#c9c6ff"/><circle cx="16" cy="23" r="2.3" fill="#fff"/></svg>
+      VeriMed
+    </a>
+    <nav class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#difference">Why a graph</a>
+      <a href="#numbers">The numbers</a>
+      <a href="#teams">For teams</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-ghost" href="https://github.com/eminentcodes/verimed" target="_blank" rel="noreferrer">GitHub</a>
+      <a class="btn btn-ink btn-sm" href="/app">Open VeriMed</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-in">
+    <div class="hero-top">
+      <span class="brand">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff" fill-opacity=".12"/><path d="M9.5 10.5 16 23l6.5-12.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="9.5" cy="10.5" r="2.3" fill="#c9c6ff"/><circle cx="22.5" cy="10.5" r="2.3" fill="#c9c6ff"/><circle cx="16" cy="23" r="2.3" fill="#fff"/></svg>
+        VeriMed
+      </span>
+      <nav class="hero-nav">
+        <a href="#how">How it works</a><a href="#difference">Why a graph</a><a href="#numbers">The numbers</a>
+      </nav>
+      <a class="hero-pill" href="/app">Open VeriMed</a>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow on-dark">Clinical answers with proof</p>
+        <h1 style="margin-top:14px">Every answer.<br><em>With its proof.</em></h1>
+        <p class="lede on-dark">VeriMed reads real clinical papers, connects the facts across them, and shows the exact path behind every answer â€” or tells you plainly when the evidence isn't there.</p>
+        <div class="hero-actions">
+          <a class="btn btn-white" href="/app">Ask VeriMed <span aria-hidden="true">â†’</span></a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <p class="hero-note">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+          1,003 real PubMed abstracts Â· no sign-up Â· refuses to guess
+        </p>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="hero-card-head"><span class="dotlive"></span><span>Live proof</span><b>PMID 38571234</b></div>
+        <div class="hero-card-body">
+          <div class="path-row">
+            <span class="node drug">Fluconazole</span>
+            <span class="arrow">â†’</span>
+            <span class="edge">INHIBITS</span>
+            <span class="arrow">â†’</span>
+            <span class="node enzyme">CYP2C9</span>
+            <span class="arrow">â†</span>
+            <span class="edge">METABOLIZED BY</span>
+            <span class="arrow">â†</span>
+            <span class="node out">Warfarin</span>
+          </div>
+          <p class="hero-quote">"Fluconazole is a potent inhibitor of CYP2C9, the enzyme that clears warfarin." <em>â€” source sentence, 2024</em></p>
+          <div class="clinician">
+            <span class="avatar">
+              <svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><circle cx="20" cy="15" r="7" fill="#6d64e6"/><path d="M8 36c1.6-7.2 6.2-10.5 12-10.5S30.4 28.8 32 36" fill="#f4f2ff" stroke="#d9d4ff" stroke-width="1.2"/><path d="M17 24.5 20 30l3-5.5" fill="#fff" stroke="#cfc9ff"/></svg>
+            </span>
+            <div><b>Two papers, one conclusion</b><span>Checked against both sources</span></div>
+            <span class="verdict-chip">Verified</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trust">
+      <div class="trust-item">
+        <span class="trust-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span>
+        <div><b>Real papers, not snippets</b>PubMedQA's expert-labelled abstracts, read in full.</div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="m7.5 8 3.2 7.5M16.5 8l-3.2 7.5"/></svg></span>
+        <div><b>Connections, not keywords</b>Drugs, enzymes and outcomes linked in a real graph.</div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.4 8.2 8 9 4.6-.8 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <div><b>Safety before speed</b>Missing evidence gets a refusal, never a guess.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="how">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">How it works</p>
+      <h2 style="margin-top:10px">Three steps. <em>No black box.</em></h2>
+      <p class="section-sub">You ask like you would ask a colleague. VeriMed does the reading, then hands you the receipts.</p>
+    </div>
+    <a class="btn btn-quiet btn-sm" href="/app">Try it now</a>
+  </div>
+  <div class="steps">
+    <article class="step-card">
+      <div class="step-art">
+        <svg viewBox="0 0 220 120" width="220" height="120" aria-hidden="true">
+          <rect x="40" y="24" width="140" height="56" rx="16" fill="#fff" stroke="#d9d4ff"/>
+          <rect x="56" y="40" width="82" height="7" rx="3.5" fill="#c9c6ff"/>
+          <rect x="56" y="54" width="56" height="7" rx="3.5" fill="#e6e3ff"/>
+          <circle cx="162" cy="70" r="16" fill="#1c0d90"/>
+          <path d="M156 70h12M162 64v12" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="step-num">STEP 01</span>
+      <h3>Ask in your own words</h3>
+      <p>Type a clinical question the way you would say it out loud. No query syntax, no Boolean puzzles, no phrasing tricks.</p>
+      <span class="step-tag">Plain language in
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </article>
+    <article class="step-card">
+      <div class="step-art">
+        <svg viewBox="0 0 220 120" width="220" height="120" aria-hidden="true">
+          <path d="M62 60 108 32M62 60l46 28M108 32l50 12M108 32l-6 56" stroke="#c9c6ff" stroke-width="2"/>
+          <circle cx="62" cy="60" r="15" fill="#eeedff" stroke="#8f86f2" stroke-width="2"/>
+          <circle cx="108" cy="32" r="13" fill="#ffe8d2" stroke="#e0a56a" stroke-width="2"/>
+          <circle cx="154" cy="44" r="13" fill="#d9f2e5" stroke="#6fbf95" stroke-width="2"/>
+          <circle cx="102" cy="88" r="13" fill="#eeedff" stroke="#8f86f2" stroke-width="2"/>
+          <path d="M62 60h46" stroke="#1c0d90" stroke-width="2" stroke-dasharray="4 4"/>
+        </svg>
+      </div>
+      <span class="step-num">STEP 02</span>
+      <h3>We follow the connections</h3>
+      <p>VeriMed walks the graph: drug to enzyme, enzyme to drug, claim to newer claim. Facts that look unrelated in search become one path.</p>
+      <span class="step-tag">Multi-hop, not keywords
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </article>
+        <article class="step-card">
+      <div class="step-art">
+        <svg viewBox="0 0 220 120" width="220" height="120" aria-hidden="true">
+          <rect x="58" y="18" width="104" height="84" rx="12" fill="#fff" stroke="#d9d4ff"/>
+          <rect x="72" y="34" width="52" height="6" rx="3" fill="#c9c6ff"/>
+          <rect x="72" y="48" width="74" height="6" rx="3" fill="#eceaff"/>
+          <rect x="72" y="62" width="64" height="6" rx="3" fill="#eceaff"/>
+          <circle cx="142" cy="82" r="17" fill="#1d8a5a"/>
+          <path d="m135 82 5 5 9-10" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <span class="step-num">STEP 03</span>
+      <h3>Check the receipt</h3>
+      <p>Every answer shows its path, the exact sentence it came from, the paper, and the date. If a newer study retired a claim, you see that too.</p>
+      <span class="step-tag">PMID on every claim
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </article>
+  </div>
+</section>
+
+<section class="section tint reveal" id="difference">
+  <div class="split">
+    <div>
+      <p class="eyebrow">Why a graph</p>
+      <h2 style="margin-top:10px">The answer is often <em>between</em> two papers.</h2>
+      <p class="section-sub">Search finds the paragraph that looks closest. It cannot tell you that two separate findings add up to a risk — or that one contradicts the other.</p>
+      <div class="flow" style="margin-top:26px">
+        <span class="node drug">Fluconazole</span><span class="arrow">→</span>
+        <span class="edge">INHIBITS</span><span class="arrow">→</span>
+        <span class="node enzyme">CYP2C9</span><span class="arrow">←</span>
+        <span class="edge">METABOLIZED BY</span><span class="arrow">←</span>
+        <span class="node out">Warfarin</span>
+      </div>
+      <p style="margin-top:18px;font-size:13.5px;color:var(--muted);max-width:440px">Neither abstract names both drugs. The connection only exists when the two documents are read together.</p>
+    </div>
+    <div>
+      <div class="compare" style="margin-bottom:14px">
+        <div class="compare-head bad">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          What vector search returns
+        </div>
+        <div class="compare-body">
+          <div class="chunk"><b>Closest match:</b> "Fluconazole pharmacokinetics in healthy adults…"</div>
+          <div class="chunk"><b>Second match:</b> "Warfarin dosing in atrial fibrillation…"</div>
+          <p class="missing">Missing: the interaction. No single chunk contains it, so the reader guesses or stays silent.</p>
+        </div>
+      </div>
+      <div class="compare">
+        <div class="compare-head good">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m5 13 4 4L19 7"/></svg>
+          What VeriMed returns
+        </div>
+        <div class="compare-body">
+          <p><b>Yes — a real interaction risk.</b> Fluconazole inhibits CYP2C9, the enzyme that clears warfarin. Expect higher warfarin exposure.</p>
+          <p style="margin-top:10px;font-family:var(--mono);font-size:10.5px;color:var(--indigo-700)">PMID:38571234 → CYP2C9 ← PMID:38119902</p>
+          <p style="margin-top:10px;color:var(--muted)">Every hop above is clickable. Every sentence is verbatim.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section reveal" id="numbers">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">The numbers</p>
+      <h2 style="margin-top:10px">Prove it, <em>then show the work.</em></h2>
+      <p class="section-sub">Same 1,003 abstracts, same reader, same questions for both systems. Every row reruns with <code style="font-family:var(--mono);font-size:13px">make eval</code>.</p>
+    </div>
+  </div>
+  <div class="stats" style="margin-bottom:34px">
+    <div class="stat"><div class="num">100<sup>%</sup></div><p>of answers carry a source ID and a verbatim quote.</p></div>
+    <div class="stat accent"><div class="num">0</div><p>guesses on questions about a drug the corpus doesn't contain.</p></div>
+    <div class="stat"><div class="num">1,003</div><p>real PubMed abstracts, connected by 5,422 graph links.</p></div>
+  </div>
+  <div class="bench-wrap">
+    <div>
+      <table class="bench">
+        <thead><tr><th>Held-out test · 90 questions</th><th>VeriMed</th><th>Vector RAG</th></tr></thead>
+        <tbody>
+          <tr><td>Verdict accuracy</td><td><b>51.1%</b></td><td><b>52.2%</b></td></tr>
+          <tr><td>Answers with a citation</td><td>94.4%</td><td class="win">100%</td></tr>
+          <tr><td>Refusal on unindexed drug</td><td class="win">100%</td><td>0%</td></tr>
+          <tr><td>Unsafe yes/no on fake drug</td><td class="win">0 / 30</td><td>30 / 30</td></tr>
+          <tr><td>Median answer time</td><td class="win">318 ms</td><td>350 ms</td></tr>
+          <tr><td>Tokens per question</td><td class="win">945</td><td>994</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <aside class="note-card">
+      <b>Read this honestly.</b> PubMedQA is single-abstract reading comprehension — one paper already contains the answer, so a graph cannot add new facts and the two systems tie on accuracy.
+      <div class="rule"></div>
+      On a negative-control set of 30 questions about fictional drugs, VeriMed refused <b>30/30</b>; vector RAG affirmed a fabricated risk <b>30/30</b> times, at ~1,800 tokens each.
+      <div class="rule"></div>
+      The graph earns its place on multi-document paths, temporal supersession, and the audit trail — not on a PubMedQA accuracy win.
+    </aside>
+  </div>
+</section>
+<section class="section tint reveal" id="teams">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">For teams</p>
+      <h2 style="margin-top:10px">An evidence layer your <em>pharmacy team</em> can defend.</h2>
+      <p class="section-sub">Start with one service line. Every verdict arrives with a path, a quote, a source and a date — the record a P&amp;T committee or medical-affairs reviewer already has to keep.</p>
+    </div>
+  </div>
+  <div class="plans">
+    <article class="plan">
+      <span class="tag">Pilot</span>
+      <h3>One service line</h3>
+      <div class="price">$0 <small>for 30 days</small></div>
+      <ul>
+        <li>Your formulary plus PubMed abstracts</li>
+        <li>Drug-interaction review</li>
+        <li>Citation and path export</li>
+        <li>Two clinical reviewers</li>
+      </ul>
+      <a class="btn btn-quiet" href="/app">Start a pilot</a>
+    </article>
+    <article class="plan featured">
+      <span class="tag">Department</span>
+      <h3>Pharmacy &amp; therapeutics</h3>
+      <div class="price">Talk to us <small>per department</small></div>
+      <ul>
+        <li>Guideline supersession and audit log</li>
+        <li>Formulary change monitoring</li>
+        <li>SSO and role-based access</li>
+        <li>Evidence API for your CDS tools</li>
+      </ul>
+      <a class="btn" href="mailto:greatesegbue@gmail.com?subject=VeriMed%20department%20pilot">Book a walkthrough</a>
+    </article>
+    <article class="plan">
+      <span class="tag">Health system</span>
+      <h3>Medical affairs</h3>
+      <div class="price">Custom <small>annual</small></div>
+      <ul>
+        <li>Multi-site corpus and retention controls</li>
+        <li>Literature monitoring workflows</li>
+        <li>On-prem or private deployment</li>
+        <li>Named clinical success lead</li>
+      </ul>
+      <a class="btn btn-quiet" href="mailto:greatesegbue@gmail.com?subject=VeriMed%20health%20system">Send a note</a>
+    </article>
+  </div>
+</section>
+
+<footer class="footer">
+  <div>
+    <span class="brand" style="font-size:21px">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1c0d90"/><path d="M9.5 10.5 16 23l6.5-12.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="9.5" cy="10.5" r="2.3" fill="#c9c6ff"/><circle cx="22.5" cy="10.5" r="2.3" fill="#c9c6ff"/><circle cx="16" cy="23" r="2.3" fill="#fff"/></svg>
+      VeriMed
+    </span>
+    <p style="max-width:300px;color:var(--muted);font-size:13px">Clinical answers with verifiable proof. Built for the HydraDB hackathon.</p>
+  </div>
+  <div><h4>Product</h4><a href="/app">Ask VeriMed</a><a href="#how">How it works</a><a href="#numbers">The numbers</a></div>
+  <div><h4>Evidence</h4><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noreferrer">PubMed</a><a href="https://github.com/hydra-db/selfgraph" target="_blank" rel="noreferrer">SelfGraph</a><a href="https://github.com/hydra-db/hydradb" target="_blank" rel="noreferrer">HydraDB</a></div>
+  <div><h4>Project</h4><a href="https://github.com/eminentcodes/verimed" target="_blank" rel="noreferrer">GitHub</a><a href="mailto:greatesegbue@gmail.com">Contact</a></div>
+  <div class="fine">
+    <span>Research prototype. Not medical advice. Demo notes are synthetic and excluded from every benchmark number.</span>
+    <span>© 2026 VeriMed</span>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

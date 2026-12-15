@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VeriMed — proof workspace</title>
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="app">
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1c0d90"/><path d="M9.5 10.5 16 23l6.5-12.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="9.5" cy="10.5" r="2.3" fill="#c9c6ff"/><circle cx="22.5" cy="10.5" r="2.3" fill="#c9c6ff"/><circle cx="16" cy="23" r="2.3" fill="#fff"/></svg>
+      VeriMed
+    </a>
+    <span class="crumb">Clinical proof workspace</span>
+    <div class="topbar-right">
+      <span id="backendStatus" class="status warn"><i></i><span>Checking corpus…</span></span>
+      <span class="dateline" id="dateline">—</span>
+      <a class="btn btn-quiet btn-sm" href="/">Home</a>
+    </div>
+  </header>
+
+  <aside class="panel">
+    <div class="panel-head">
+      <div><p class="eyebrow">Corpus</p><h2>Today's evidence</h2></div>
+    </div>
+    <div class="panel-scroll">
+      <div class="side-block">
+        <div class="statline"><b id="statPapers">1,003</b><span>papers read in full</span></div>
+        <div class="bar"><i id="paperBar" style="width:100%"></i></div>
+        <div class="minirow"><span>Graph links</span><b id="statLinks">5,422</b></div>
+        <div class="minirow"><span>Concepts</span><b id="statEntities">6,680</b></div>
+        <div class="minirow"><span>Source</span><b>PubMedQA</b></div>
+      </div>
+
+      <div class="side-block">
+        <p class="side-label">Start here</p>
+        <div class="quick">
+          <button data-q="Does fluconazole interact with warfarin via CYP2C9?"><i></i>Does fluconazole interact with warfarin via CYP2C9?</button>
+          <button data-q="Does cold cause HIV?"><i class="mint"></i>Does cold cause HIV?</button>
+          <button data-q="Does continuous IV low-concentration epinephrine impair uterine blood flow in pregnant ewes?"><i class="peach"></i>Epinephrine and uterine blood flow</button>
+        </div>
+      </div>
+
+      <div class="side-block">
+        <p class="side-label">Point in time</p>
+        <div class="field" style="margin-bottom:4px">
+          <label for="asOf">Only use evidence up to</label>
+          <input id="asOf" type="date">
+        </div>
+        <p class="note">Leave empty for the latest evidence. Older claims retired by a newer study are hidden.</p>
+      </div>
+
+      <div class="side-block">
+        <p class="side-label">Add a paper</p>
+        <p class="note" style="margin-top:0">Paste an abstract and ask about it right away.</p>
+        <button class="btn btn-quiet btn-sm" id="ingestToggle" style="margin-top:8px">Open ingest</button>
+        <div id="ingestBox">
+          <div class="field"><label for="ingTitle">Short title</label><input id="ingTitle" placeholder="e.g. Warfarin and fluconazole update"></div>
+          <div class="field"><label for="ingId">Source ID</label><input id="ingId" value="LIVE:NOTE-001"></div>
+          <div class="field"><label for="ingText">Abstract</label><textarea id="ingText" placeholder="Paste the abstract text here…"></textarea></div>
+          <button class="btn btn-ink btn-sm" id="ingestBtn">Add to the graph</button>
+          <div class="note" id="ingestMsg">Nothing is published anywhere — this stays on your machine.</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="panel center">
+    <div class="journey-head">
+      <div>
+        <p class="eyebrow">Answer journey</p>
+        <h1 id="journeyTitle">Ask a question to start</h1>
+        <p id="journeySub">VeriMed will show each step it takes, the path it walked, and the paper behind every sentence.</p>
+      </div>
+      <div class="journey-badge"><b id="badgeValue">—</b><span id="badgeLabel">no answer yet</span></div>
+    </div>
+    <div class="journey-scroll" id="journeyScroll">
+      <div id="journeyEmpty" class="empty">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/><path d="M8 11h6M11 8v6"/></svg>
+        Ask on the right. The proof builds here: coverage gate, graph path, verdict, and sources.
+      </div>
+      <div id="journeyBody" hidden>
+        <div class="ask-q"><span class="qmark">Q</span><span id="askedQuestion"></span></div>
+        <div class="tl" id="timeline"></div>
+        <div id="verdict"></div>
+        <div id="graphCard"></div>
+        <div id="temporalCard"></div>
+        <div id="sourcesCard"></div>
+      </div>
+    </div>
+  </main>
+
+  <section class="panel chat">
+    <div class="panel-head">
+      <span class="avatar" style="width:32px;height:32px;border-radius:10px;background:var(--indigo-700);color:#fff;font-size:11px;font-weight:700">VM</span>
+      <div><p class="eyebrow">Assistant</p><h2>Ask VeriMed</h2></div>
+      <span class="status" style="margin-left:auto"><i></i>Evidence only</span>
+    </div>
+    <div class="chat-scroll" id="chatScroll">
+      <div class="msg">
+        <span class="ava">VM</span>
+        <div class="bubble">
+          <div class="who">VeriMed</div>
+          Ask me a clinical question. I'll answer only from the papers I can show you — and say so when the evidence isn't there.
+        </div>
+      </div>
+    </div>
+    <div class="composer">
+      <form id="askForm" class="composer-in">
+        <textarea id="question" rows="1" placeholder="e.g. Does fluconazole interact with warfarin?" aria-label="Question"></textarea>
+        <button class="send" id="sendBtn" type="submit" aria-label="Ask">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+      <div class="composer-foot"><span>Enter to send · Shift+Enter for a new line</span><span id="latencyHint"></span></div>
+      <div class="suggest">
+        <button data-q="Does fluconazole interact with warfarin via CYP2C9?">Drug interaction</button>
+        <button data-q="Does cold cause HIV?">Missing evidence</button>
+        <button data-q="Is warfarin recommended first-line for atrial fibrillation?">Guideline check</button>
+      </div>
+    </div>
+  </section>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

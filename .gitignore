@@ -1,0 +1,21 @@
+# secrets
+.env
+*.key
+
+# local database / indexes
+.hydradb/
+artifacts/graph/
+artifacts/index/
+artifacts/*.log
+artifacts/*.pid
+
+# scratch
+.cache_*
+.patch-*
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
