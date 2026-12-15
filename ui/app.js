@@ -8,7 +8,7 @@ function addMsg(role, html, meta) {
   wrap.className = 'msg' + (role === 'user' ? ' user' : '');
   wrap.innerHTML = `<span class="ava">${role === 'user' ? 'YOU' : 'VM'}</span>
     <div class="bubble"><div class="who">${role === 'user' ? 'You' : 'VeriMed'}</div>${html}
-    <div class="msg-time">${clock()}${meta ? ' · ' + esc(meta) : ''}</div></div>`;
+    <div class="msg-time">${clock()}${meta ? ' - ' + esc(meta) : ''}</div></div>`;
   $('chatScroll').appendChild(wrap);
   $('chatScroll').scrollTop = $('chatScroll').scrollHeight;
   return wrap;
@@ -75,7 +75,7 @@ async function ask(question) {
     typing(false);
     renderChat(data, question);
     renderJourney(data, question);
-    $('latencyHint').textContent = `${(data.latency_ms || elapsed).toFixed(0)} ms · ${fmt(data.usage?.total_tokens || 0)} tokens`;
+    $('latencyHint').textContent = `${(data.latency_ms || elapsed).toFixed(0)} ms - ${fmt(data.usage?.total_tokens || 0)} tokens`;
   } catch (err) {
     typing(false);
     addMsg('assistant', `<b>Something went wrong.</b><br>${esc(err.message)}<br><span style="color:var(--muted)">Is the local server still running?</span>`);
@@ -94,7 +94,7 @@ function renderChat(data, question) {
   const text = esc(data.answer || 'No answer was returned.');
   const head = refused
     ? `<b>Not enough evidence.</b><br>`
-    : `<b>${esc((data.verdict_display || data.verdict || '').toUpperCase())}</b> — `;
+    : `<b>${esc((data.verdict_display || data.verdict || '').toUpperCase())}</b> - `;
   addMsg('assistant', `${head}${text}<div>${cites}</div>`, `${(data.latency_ms || 0).toFixed(0)} ms`);
 }
 
@@ -104,7 +104,7 @@ function renderJourney(data, question) {
   $('askedQuestion').textContent = question;
   const refused = data.status !== 'VERIFIED';
   const verdict = String(data.verdict_display || data.verdict || '').toLowerCase();
-  $('journeyTitle').textContent = refused ? 'No answer — and that is the answer.' : 'Here is the path we walked.';
+  $('journeyTitle').textContent = refused ? 'No answer - and that is the answer.' : 'Here is the path we walked.';
   $('journeySub').textContent = refused
     ? 'The corpus does not contain the concepts this question needs, so VeriMed stops instead of guessing.'
     : 'Each step below is replayable. The citations are the papers the answer rests on.';
@@ -132,7 +132,7 @@ function renderJourney(data, question) {
     <div class="verdict-top ${topClass}"><b>${refused ? 'Safety gate' : 'Verdict'}</b><span class="v">${esc(refused ? 'Not enough evidence' : (data.verdict_display || data.verdict || '').toUpperCase())}</span></div>
     <div class="verdict-body">${esc(data.answer || '')}
       <div class="cites">${cites || '<span class="cite">no citations</span>'}</div>
-      <div class="meta-row"><span><b>Backend</b> ${esc((data.backend || 'graph').replace('Store',''))}</span><span><b>Reader</b> ${esc(data.reader || '—')}</span><span><b>Tokens</b> ${fmt(u.total_tokens || 0)}</span><span><b>Time</b> ${(data.latency_ms || 0).toFixed(0)} ms</span></div>
+      <div class="meta-row"><span><b>Backend</b> ${esc((data.backend || 'graph').replace('Store',''))}</span><span><b>Reader</b> ${esc(data.reader || '-')}</span><span><b>Tokens</b> ${fmt(u.total_tokens || 0)}</span><span><b>Time</b> ${(data.latency_ms || 0).toFixed(0)} ms</span></div>
     </div></div>`;
 
   renderGraph(data);
@@ -151,13 +151,13 @@ function renderGraph(data) {
   }
   const flow = paths.map(p => `<div class="path-row" style="margin:0 0 8px">${String(p.text || '').split('|').map(part => {
     const bits = part.trim().match(/^(.+?)\s*-\[\s*([A-Z_]+)\s*\]->\s*(.+)$/);
-    return bits ? `<span class="node">${esc(bits[1])}</span><span class="arrow">→</span><span class="edge">${esc(bits[2].replace(/_/g,' '))}</span><span class="arrow">→</span><span class="node out">${esc(bits[3])}</span>` : `<span class="node">${esc(part.trim())}</span>`;
+    return bits ? `<span class="node">${esc(bits[1])}</span><span class="arrow">-></span><span class="edge">${esc(bits[2].replace(/_/g,' '))}</span><span class="arrow">-></span><span class="node out">${esc(bits[3])}</span>` : `<span class="node">${esc(part.trim())}</span>`;
   }).join('')}</div>`).join('');
   const seeds = nodes.filter(n => n.seed).slice(0, 6);
   const width = 620, height = 190;
   const positioned = seeds.map((n, i) => ({...n, x: 90 + (i % 3) * 220, y: 60 + Math.floor(i / 3) * 80}));
   const svgNodes = positioned.map(n => `<g><circle cx="${n.x}" cy="${n.y}" r="34" fill="#eeedff" stroke="#8f86f2"/><text x="${n.x}" y="${n.y + 4}" text-anchor="middle" font-size="9.5" fill="#0d0379" font-family="Segoe UI, sans-serif">${esc(String(n.label).slice(0, 14))}</text></g>`).join('');
-  $('graphCard').innerHTML = `<div class="card"><div class="card-head"><b>Proof path</b><span class="hint">${edges.length} links · ${nodes.length} concepts</span></div>
+  $('graphCard').innerHTML = `<div class="card"><div class="card-head"><b>Proof path</b><span class="hint">${edges.length} links - ${nodes.length} concepts</span></div>
     <div class="card-body">${flow}
       <div class="graph-box"><svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Graph path">${svgNodes || `<text x="20" y="100" font-size="11" fill="#9a99ac">Graph evidence attached to the sources below.</text>`}</svg></div>
       <div class="legend"><span><i style="background:#eeedff;border:1px solid #8f86f2"></i>clinical concept</span><span><i style="background:#d9f2e5"></i>source-backed claim</span><span><i style="background:#ffe8d2"></i>relation</span></div>
@@ -178,9 +178,9 @@ function renderSources(data) {
       return `<article class="source">
         <div class="source-top"><b>${esc(s.title || s.display_id || s.source_id)}</b>
           ${s.demo ? '<span class="src-badge">demo note</span>' : ''}
-          ${link ? `<a href="${link}" target="_blank" rel="noreferrer">PMID ${esc(pmid)} ↗</a>` : `<span style="margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--faint)">${esc(s.display_id || '')}</span>`}
+          ${link ? `<a href="${link}" target="_blank" rel="noreferrer">PMID ${esc(pmid)} ^</a>` : `<span style="margin-left:auto;font-family:var(--mono);font-size:10.5px;color:var(--faint)">${esc(s.display_id || '')}</span>`}
         </div>
-        <p>“${esc(String(quote).slice(0, 420))}”</p>
+        <p>"${esc(String(quote).slice(0, 420))}"</p>
       </article>`;
     }).join('')}</div></div>`;
 }
@@ -199,7 +199,7 @@ async function ingest() {
   if (!text) { $('ingestMsg').textContent = 'Paste an abstract first.'; return; }
   const btn = $('ingestBtn');
   btn.disabled = true;
-  $('ingestMsg').textContent = 'Reading and linking the note…';
+  $('ingestMsg').textContent = 'Reading and linking the note...';
   try {
     const res = await fetch('/api/ingest', {method: 'POST', headers: {'Content-Type': 'application/json'},
       body: JSON.stringify({text, source_id: $('ingId').value.trim() || 'LIVE:NOTE-001', title: $('ingTitle').value.trim() || 'Live note', event_time: new Date().toISOString().slice(0, 10)})});

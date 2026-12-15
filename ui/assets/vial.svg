@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-label="A vial of medicine on a blue surface">
+<defs>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dcecfb"/><stop offset="1" stop-color="#bcd9f3"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2f7ff" stop-opacity=".95"/><stop offset=".45" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#cfe0f2" stop-opacity=".9"/></linearGradient>
+  <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0b46a"/><stop offset="1" stop-color="#d98a35"/></linearGradient>
+</defs>
+<rect width="480" height="400" rx="26" fill="url(#b)"/>
+<circle cx="396" cy="74" r="92" fill="#fff" opacity=".25"/>
+<ellipse cx="240" cy="344" rx="120" ry="22" fill="#3a5a78" opacity=".16"/>
+<g transform="translate(0,6)">
+  <rect x="206" y="70" width="68" height="26" rx="8" fill="#1c0d90"/>
+  <rect x="212" y="88" width="56" height="16" rx="4" fill="#efeaff"/>
+  <path d="M196 112h88c8 0 14 6 14 14v146c0 20-16 36-36 36h-44c-20 0-36-16-36-36V126c0-8 6-14 14-14z" fill="url(#glass)" stroke="#a9c3dc" stroke-width="2"/>
+  <path d="M188 196h104v72c0 20-16 36-36 36h-32c-20 0-36-16-36-36z" fill="url(#liquid)"/>
+  <rect x="196" y="206" width="88" height="66" rx="6" fill="#fffdf8"/>
+  <text x="240" y="232" text-anchor="middle" font-family="Constantia, Georgia, serif" font-size="17" fill="#1c0d90">VeriMed</text>
+  <rect x="208" y="242" width="64" height="5" rx="2.5" fill="#c9c6ff"/>
+  <rect x="216" y="254" width="48" height="5" rx="2.5" fill="#e0ddff"/>
+  <rect x="200" y="130" width="14" height="56" rx="7" fill="#ffffff" opacity=".7"/>
+</g>
+<circle cx="118" cy="302" r="20" fill="#fff" opacity=".72"/><circle cx="150" cy="322" r="12" fill="#fff" opacity=".5"/>
+<circle cx="372" cy="290" r="14" fill="#fff" opacity=".6"/>
+</svg>

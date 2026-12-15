@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="A cited answer with a verified check">
+<rect width="360" height="220" rx="18" fill="#f6f3ff"/>
+<rect x="64" y="24" width="176" height="172" rx="16" fill="#fff" stroke="#dfd9ff"/>
+<rect x="84" y="46" width="88" height="9" rx="4.5" fill="#c9c6ff"/>
+<rect x="84" y="66" width="132" height="8" rx="4" fill="#ece9ff"/>
+<rect x="84" y="82" width="112" height="8" rx="4" fill="#ece9ff"/>
+<rect x="84" y="98" width="126" height="8" rx="4" fill="#ece9ff"/>
+<rect x="84" y="122" width="64" height="20" rx="10" fill="#eeedff"/>
+<text x="94" y="136" font-family="Consolas, monospace" font-size="9" fill="#1c0d90">PMID 38571234</text>
+<rect x="84" y="150" width="54" height="20" rx="10" fill="#eeedff"/>
+<text x="94" y="164" font-family="Consolas, monospace" font-size="9" fill="#1c0d90">PMID 38119902</text>
+<circle cx="256" cy="150" r="34" fill="#1d8a5a"/>
+<path d="m241 150 10 10 18-20" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

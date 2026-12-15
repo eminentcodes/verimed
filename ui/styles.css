@@ -1,4 +1,4 @@
-/* VeriMed design system — palette sampled from the reference */
+/* VeriMed design system - palette sampled from the reference */
 :root{
   --indigo-950:#05004f;--indigo-900:#07006a;--indigo-800:#140a7d;--indigo-700:#1c0d90;--indigo-600:#2a1f89;
   --ink:#0d0379;--text:#3c3b55;--muted:#74738a;--faint:#9a99ac;
@@ -314,3 +314,90 @@ body.app{background:#eef0f8;height:100vh;overflow:hidden}
   .topbar .crumb{display:none}
   .footer{grid-template-columns:1fr 1fr}
 }
+
+/* ---- 2026 redesign: reference-matched scale and hero ---- */
+body{font-size:17px}
+.page{max-width:1360px;margin:0 auto;padding:18px 24px 40px}
+.hero{max-width:1312px;margin:0 auto;padding:30px 44px 34px;border-radius:36px}
+.hero-top{padding:2px 0 40px;gap:24px}
+.hero-top .brand{font-size:24px}
+.hero-top .brand svg{width:30px;height:30px}
+.hero-nav{font-size:15.5px;gap:28px}
+.hero-pill{padding:12px 22px;font-size:15px}
+.hero-grid{grid-template-columns:minmax(0,1fr) 500px;gap:48px;padding:6px 0 40px}
+.hero h1{font-size:clamp(54px,5.1vw,82px);line-height:.98;letter-spacing:-.028em}
+.hero .lede{margin-top:24px;font-size:20px;line-height:1.62;max-width:560px}
+.hero-actions{margin-top:32px}
+.btn{padding:16px 28px;font-size:16.5px}
+.btn-sm{padding:10px 18px;font-size:14.5px}
+.hero-note{font-size:14.5px;margin-top:22px}
+.hero-figure{position:relative;margin:0;border-radius:28px;overflow:hidden;box-shadow:0 40px 70px -34px rgba(0,0,0,.6);background:#ead8c4}
+.hero-figure img{width:100%;height:100%;object-fit:cover;display:block}
+.figure-tag{position:absolute;top:16px;left:16px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.94);color:#1c0d90;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:8px 13px;border-radius:999px}
+.figure-card{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-radius:18px;padding:14px 16px;color:#0d0379;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.figure-card .path-row{margin-bottom:8px}
+.figure-card p{font-size:13px;color:#74738a;margin:0}
+.trust{padding-top:28px;gap:26px}
+.trust-item{font-size:14.5px}
+.trust-item b{font-size:15px}
+.trust-ico{width:36px;height:36px}
+.section{padding:84px 64px;border-radius:36px;margin-top:22px}
+.center-head{text-align:center;max-width:780px;margin:0 auto 50px}
+.center-head h2{font-size:clamp(40px,4.2vw,60px);margin-top:12px}
+.center-head p{font-size:18px;color:#74738a;margin:16px auto 0;max-width:620px}
+.section h2{font-size:clamp(38px,4vw,58px)}
+.section-sub{font-size:18px}
+.steps{gap:22px}
+.step-card{padding:18px 18px 26px;min-height:430px;background:#fbfbfe}
+.step-art{height:220px;margin-bottom:22px;border-radius:20px;background:#f3f0ff;padding:0;overflow:hidden;display:block}
+.step-art img{width:100%;height:100%;object-fit:cover;display:block}
+.step-num{font-size:12.5px}
+.step-card h3{font-size:28px;margin:10px 0 10px}
+.step-card p{font-size:15.5px;line-height:1.6}
+.split{grid-template-columns:460px minmax(0,1fr);gap:56px;align-items:center}
+.split-art img{width:100%;border-radius:26px;display:block}
+.compare{border-radius:20px}
+.compare-head{font-size:12.5px;padding:15px 20px}
+.compare-body{font-size:15px;padding:20px}
+.compare-body .chunk{font-size:14px}
+.mono{font-family:var(--mono);font-size:12px;color:#1c0d90;margin-top:12px}
+.stats{gap:22px;margin-bottom:40px}
+.stat{padding:32px}
+.stat .num{font-size:clamp(74px,7vw,104px)}
+.stat p{font-size:15px;margin-top:16px}
+.bench-wrap{gap:40px}
+table.bench{font-size:16px}
+table.bench th,table.bench td{padding:16px 12px}
+table.bench thead th{font-size:12px}
+.note-card{font-size:15.5px;padding:28px;border-radius:24px}
+.plans{gap:22px}
+.plan{padding:32px;border-radius:26px}
+.plan h3{font-size:30px}
+.plan .price{font-size:46px}
+.plan ul{font-size:15px;gap:12px}
+.footer{max-width:1312px;padding:10px 20px 0;font-size:15px;grid-template-columns:1.5fr repeat(3,.6fr)}
+.footer .brand{font-size:22px;margin-bottom:12px}
+.footer p{font-size:14.5px;color:#74738a}
+@media(max-width:1180px){.hero-grid{grid-template-columns:1fr}.hero-figure{max-height:520px}.split{grid-template-columns:1fr}.split-art{max-width:420px}}
+@media(max-width:820px){.page{padding:10px}.hero{padding:24px}.hero h1{font-size:46px}.section{padding:44px 24px}.step-art{height:180px}}
+
+/* app scale */
+.panel-head h2{font-size:22px}
+.side-label{font-size:11.5px}
+.statline b{font-size:34px}
+.statline span{font-size:13px}
+.minirow{font-size:12.8px}
+.quick button{font-size:13.5px;padding:13px 14px}
+.field input,.field textarea{font-size:14px;padding:11px 13px}
+.journey-head h1{font-size:31px}
+.journey-head p{font-size:13.5px}
+.tl-title{font-size:15px}
+.tl-body{font-size:13px}
+.verdict-body{font-size:15px}
+.meta-row{font-size:11.5px}
+.card-head b{font-size:13.5px}
+.source-top b{font-size:13.5px}
+.source p{font-size:12.8px}
+.bubble{font-size:13.5px}
+.composer textarea{font-size:14px}
+.suggest button{font-size:11.5px;padding:7px 12px}

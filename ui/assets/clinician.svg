@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" role="img" aria-label="Clinician in a white coat">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6ecdd"/><stop offset="1" stop-color="#ead8c4"/></linearGradient>
+  <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6e8f3"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a6a48"/><stop offset="1" stop-color="#7c5136"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".22" r=".7"><stop offset="0" stop-color="#fff8ee" stop-opacity=".85"/><stop offset="1" stop-color="#fff8ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="560" height="620" rx="28" fill="url(#bg)"/>
+<rect width="560" height="620" rx="28" fill="url(#glow)"/>
+<circle cx="432" cy="112" r="86" fill="#fff" opacity=".28"/>
+<circle cx="96" cy="470" r="120" fill="#fff" opacity=".18"/>
+<ellipse cx="282" cy="612" rx="196" ry="26" fill="#3a2a1c" opacity=".12"/>
+<path d="M120 620c6-118 74-172 162-172s156 54 162 172z" fill="url(#coat)"/>
+<path d="M236 448c4 26 14 40 20 52 4 7 10 7 14 0 6-12 16-26 20-52-16-10-38-10-54 0z" fill="#c99a76"/>
+<path d="M236 448c14 10 30 12 46 0l-8-26h-30z" fill="#b9855f"/>
+<ellipse cx="272" cy="358" rx="82" ry="96" fill="url(#skin)"/>
+<path d="M190 350c-6-72 30-118 84-118 56 0 88 48 80 116-10-30-22-44-34-52-26 14-70 18-104 6-10 12-20 26-26 48z" fill="#22160f"/>
+<circle cx="206" cy="300" r="20" fill="#22160f"/><circle cx="230" cy="272" r="20" fill="#22160f"/><circle cx="262" cy="258" r="21" fill="#22160f"/><circle cx="296" cy="258" r="21" fill="#22160f"/><circle cx="328" cy="272" r="20" fill="#22160f"/><circle cx="348" cy="300" r="18" fill="#22160f"/>
+<ellipse cx="240" cy="352" rx="5" ry="6" fill="#241710"/><ellipse cx="306" cy="352" rx="5" ry="6" fill="#241710"/>
+<path d="M224 334c8-6 20-6 28-1M292 333c8-5 20-5 28 1" stroke="#241710" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M272 366c-4 10-6 18 2 20" stroke="#5d3b28" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M252 404c10 7 30 7 40 0" stroke="#4a2c1d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M258 470c0 44 4 96 10 150M286 470c0 44-4 96-10 150" stroke="#b9855f" stroke-width="4" fill="none" opacity=".6"/>
+<path d="M212 462c-18 24-28 54-26 92M332 462c18 24 28 54 26 92" stroke="#cfd2e2" stroke-width="3" fill="none"/>
+<path d="M214 486c22 26 94 26 116 0" stroke="#0f1a4a" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M244 498v34a16 16 0 0 0 32 0v-34" stroke="#0f1a4a" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="284" cy="546" r="19" fill="#e8eaf3" stroke="#0f1a4a" stroke-width="6"/>
+<circle cx="284" cy="546" r="7" fill="#0f1a4a"/>
+<path d="M120 620c8-96 60-146 132-158l-18 158z" fill="#ffffff" opacity=".5"/>
+<rect x="404" y="486" width="110" height="42" rx="21" fill="#fff" opacity=".9"/>
+<circle cx="426" cy="507" r="7" fill="#1d8a5a"/>
+<text x="442" y="512" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#1c3a2c">Verified</text>
+</svg>

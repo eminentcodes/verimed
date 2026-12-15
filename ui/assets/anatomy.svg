@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" role="img" aria-label="Abstract spine and ribcage line drawing">
+<defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efeaff"/><stop offset="1" stop-color="#dcd7ff"/></linearGradient></defs>
+<rect width="480" height="540" rx="26" fill="url(#bg2)"/>
+<g fill="none" stroke="#4b3fb3" stroke-width="3" stroke-linecap="round" opacity=".55">
+  <path d="M240 96c-8 44-10 92-8 140 2 56 4 108 8 168"/>
+  <path d="M232 132c-26 4-44 16-52 34M248 132c26 4 44 16 52 34"/>
+  <path d="M226 168c-34 6-58 22-66 44M254 168c34 6 58 22 66 44"/>
+  <path d="M222 206c-38 6-66 24-74 48M258 206c38 6 66 24 74 48"/>
+  <path d="M220 246c-38 8-66 26-72 52M260 246c38 8 66 26 72 52"/>
+  <path d="M220 288c-32 8-56 26-62 50M260 288c32 8 56 26 62 50"/>
+  <path d="M222 330c-26 8-46 24-52 44M258 330c26 8 46 24 52 44"/>
+  <path d="M188 130c-4 62-2 132 8 196M292 130c4 62 2 132-8 196"/>
+  <path d="M226 372c-16 10-26 24-30 42M254 372c16 10 26 24 30 42"/>
+</g>
+<g fill="#4b3fb3" opacity=".5">
+  <circle cx="240" cy="96" r="5"/><circle cx="232" cy="236" r="4"/><circle cx="248" cy="236" r="4"/><circle cx="240" cy="404" r="5"/>
+</g>
+<circle cx="110" cy="86" r="54" fill="#fff" opacity=".4"/>
+<circle cx="392" cy="466" r="66" fill="#fff" opacity=".28"/>
+</svg>

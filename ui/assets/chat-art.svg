@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-label="Question and answer bubbles">
+<rect width="360" height="220" rx="18" fill="#f6f3ff"/>
+<rect x="38" y="34" width="196" height="64" rx="18" fill="#fff" stroke="#dfd9ff"/>
+<rect x="58" y="52" width="112" height="9" rx="4.5" fill="#c9c6ff"/>
+<rect x="58" y="70" width="74" height="9" rx="4.5" fill="#e7e3ff"/>
+<rect x="126" y="120" width="196" height="62" rx="18" fill="#1c0d90"/>
+<rect x="146" y="138" width="128" height="9" rx="4.5" fill="#8f86f2"/>
+<rect x="146" y="156" width="86" height="9" rx="4.5" fill="#5b51c9"/>
+<circle cx="306" cy="52" r="17" fill="#ffe8d2"/>
+<path d="M299 52h14M306 45v14" stroke="#b2691f" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="58" cy="146" r="12" fill="#d9f2e5"/>
+<path d="m52 146 4 4 7-8" stroke="#1d8a5a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>
